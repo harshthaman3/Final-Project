@@ -721,6 +721,18 @@ body.dark .skills-list span {
         color: #444444;
     }
 }
+/* Footer date and year */
+.site-footer #year,
+.site-footer #current-date {
+    color: #61758A;
+    font-size: 13px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+body.dark .site-footer #year,
+body.dark .site-footer #current-date {
+    color: #B3C5D5;
+}
 
 /* Tablet screen */
 
