@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CSS properties and examples cheat sheet.">
+
+    <title>CSS Cheat Sheet | Harsh.dev</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body class="css-page">
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span>Harsh.dev</span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="html-cheatsheet.html">HTML</a>
+            <a class="active" href="css-cheatsheet.html">CSS</a>
+            <a href="resume.html">Resume</a>
+        </nav>
+    </header>
+
+
+    <main class="cheat-main">
+
+        <section class="page-hero css-hero"> <h1>CSS Cheat Sheet</h1>
+
+            <p>Useful CSS properties for controlling colour, spacing, typography, and responsive layouts.</p>
+        </section>
+
+
+        <section class="cheat-content">
+            <div class="cheat-grid">
+
+                <!-- CSS basics -->
+
+          <article class="cheat-card">
+                    <div class="card-top">
+                   <span class="item-type">COLOUR</span>
+                 </div>
+           <h3>Text colour</h3>
+                    <p>Sets the colour of text.</p>
+                    <pre><code>color: #243047;</code></pre>
+</article>
+             <article class="cheat-card">
+         <div class="card-top">
+                        <span class="item-type">COLOUR</span>
+                    </div>
+                    <h3>Background colour</h3>
+        <p>Sets the background colour of an element.</p>
+                    <pre><code>background-color: #f4eee7;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">TYPOGRAPHY</span>
+                    </div>
+                    <h3>Font weight</h3>
+        <p>Controls how bold the text appears.</p>
+                    <pre><code>font-weight: 700;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">SPACING</span>
+                    </div>
+                    <h3>Margin</h3>
+                    <p>Adds space outside an element.</p>
+              <pre><code>margin: 1rem;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">SPACING</span>
+                    </div>
+          <h3>Padding</h3>
+                    <p>Adds space inside an element.</p>
+                    <pre><code>padding: 1.5rem;</code></pre>
+                </article>
+                <article class="cheat-card">
+                    <div class="card-top">
+                 <span class="item-type">BORDER</span>
+                    </div>
+                    <h3>Border</h3>
+         <p>Adds a line around an element.</p>
+                    <pre><code>border: 1px solid #ddd;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">BORDER</span>
+                    </div>
+                    <h3>Rounded corners</h3>
+            <p>Rounds the corners of an element.</p>
+                    <pre><code>border-radius: 12px;</code></pre>
+                </article>
+                <article class="cheat-card">
+              <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+              <h3>Width</h3>
+                    <p>Sets the width of an element.</p>
+                    <pre><code>width: 100%;</code></pre>
+                </article>
+
+              <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+</div>
+                    <h3>Maximum width</h3>
+                    <p>Prevents an element from becoming too wide.</p>
+                    <pre><code>max-width: 1100px;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Display</h3>
+            <p>Controls how an element participates in layout.</p>
+                    <pre><code>display: flex;</code></pre>
+                </article>
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+          <h3>Gap</h3>
+                    <p>Sets space between flex or grid items.</p>
+                    <pre><code>gap: 1rem;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+          <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Grid columns</h3>
+                    <p>Defines the columns in a CSS grid.</p>
+           <pre><code>grid-template-columns: repeat(3, 1fr);</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                </div>
+              <h3>Justify content</h3>
+                    <p>Aligns items along the main axis in flexbox.</p>
+                    <pre><code>justify-content: space-between;</code></pre>
+                </article>
+
+           <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+              <h3>Align items</h3>
+                    <p>Aligns items along the cross axis in flexbox.</p>
+            <pre><code>align-items: center;</code></pre>
+            </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">EFFECT</span>
+                    </div>
+                    <h3>Box shadow</h3>
+                    <p>Adds a shadow behind an element.</p>
+              <pre><code>box-shadow: 0 8px 24px #00000014;</code></pre>
+          </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">RESPONSIVE</span>
+                  </div>
+         <h3>Media query</h3>
+                    <p>Applies styles when a screen matchesa condition.</p>
+            <pre><code>@media (max-width: 700px) { .grid { display: block; } }</code></pre>
+                </article>
+                <article class="cheat-card">
+<div class="card-top">
+                        <span class="item-type">TYPOGRAPHY</span>
+</div>
+                    <h3>Line height</h3>
+                    <p>Controls the space between lines of text.</p>
+                    <pre><code>line-height: 1.6;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">TYPOGRAPHY</span>
+                    </div>
+                    <h3>Letter spacing</h3>
+                    <p>Controls the space between letters.</p>
+                    <pre><code>letter-spacing: 2px;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">TYPOGRAPHY</span>
+                    </div>
+                    <h3>Text decoration</h3>
+                    <p>Adds an underline, overline, or line through text.</p>
+                    <pre><code>text-decoration: underline;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">TYPOGRAPHY</span>
+                    </div>
+                    <h3>Text transform</h3>
+                    <p>Changes the capitalization of text.</p>
+                    <pre><code>text-transform: uppercase;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">SPACING</span>
+                    </div>
+                    <h3>Overflow</h3>
+                    <p>Controls what happens when content exceeds its container.</p>
+                    <pre><code>overflow: hidden;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Height</h3>
+                    <p>Sets the height of an element.</p>
+                    <pre><code>height: 200px;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Minimum height</h3>
+                    <p>Sets the minimum height an element can have.</p>
+                    <pre><code>min-height: 100vh;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Position</h3>
+                    <p>Controls how an element is positioned on a page.</p>
+                    <pre><code>position: relative;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Position offsets</h3>
+                    <p>Sets the distance from the edges of a positioned element.</p>
+                    <pre><code>top: 10px;
+                      left: 20px;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Stacking order</h3>
+                    <p>Controls which positioned element appears in front.</p>
+                    <pre><code>z-index: 10;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Flex direction</h3>
+                    <p>Sets the direction of flex items.</p>
+                    <pre><code>flex-direction: column;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Flex wrap</h3>
+                    <p>Allows flex items to move onto another line.</p>
+                    <pre><code>flex-wrap: wrap;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LAYOUT</span>
+                    </div>
+                    <h3>Align content</h3>
+                    <p>Controls spacing between multiple flex or grid rows.</p>
+                    <pre><code>align-content: center;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">BACKGROUND</span>
+                    </div>
+                    <h3>Background image</h3>
+                    <p>Displays an image behind an element's content.</p>
+                    <pre><code>background-image: url("background.jpg");</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">BACKGROUND</span>
+                    </div>
+                    <h3>Background size</h3>
+                    <p>Controls how a background image fits its container.</p>
+                    <pre><code>background-size: cover;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">EFFECT</span>
+                    </div>
+                    <h3>Opacity</h3>
+                    <p>Controls how transparent an element appears.</p>
+                    <pre><code>opacity: 0.7;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">EFFECT</span>
+                    </div>
+                    <h3>Transition</h3>
+                    <p>Creates smooth changes between CSS property values.</p>
+                    <pre><code>transition: all 0.3s ease;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">EFFECT</span>
+                    </div>
+                    <h3>Transform</h3>
+                    <p>Rotates, scales, or moves an element.</p>
+                    <pre><code>transform: scale(1.05);</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">EFFECT</span>
+                    </div>
+                    <h3>Cursor</h3>
+                    <p>Changes the mouse pointer when it moves over an element.</p>
+                    <pre><code>cursor: pointer;</code></pre>
+                </article>
+
+            </div>
+
+            <p class="no-results" hidden>No matching CSS examples found.</p>
+
+        </section>
+    </main>
+    <footer class="site-footer">
+
+        <a class="brand" href="index.html">
+            <span>Harsh.dev</span>
+        </a>
+
+         <p>Harsh Development Project 2026</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML elements and examples cheat sheet.">
+
+    <title>HTML Cheat Sheet | Harsh.dev</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body class="html-page">
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            <span>Harsh.dev</span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a class="active" href="html-cheatsheet.html">HTML</a>
+            <a href="css-cheatsheet.html">CSS</a>
+            <a href="resume.html">Resume</a>
+        </nav>
+
+    </header>
+
+    <main class="cheat-main">
+ <section class="page-hero html-hero">
+            <h1>HTML Cheat Sheet</h1>
+
+            <p>
+                Common HTML elements for organizing content and building
+                accessible web pages.
+            </p>
+
+        </section>
+
+        <section class="cheat-content">
+
+            <div class="cheat-grid">
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">DOCUMENT</span>
+                    </div>
+                    <h3>Document type</h3>
+                    <p>Tells the browser to use modern HTML.</p>
+                    <pre><code>&lt;!DOCTYPE html&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">ROOT</span>
+                    </div>
+                    <h3>HTML root</h3>
+                    <p>Wraps all the content in an HTML document.</p>
+                    <pre><code>&lt;html lang="en"&gt;...&lt;/html&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">METADATA</span>
+                    </div>
+                    <h3>Head section</h3>
+                    <p>Contains page information and linked resources.</p>
+                    <pre><code>&lt;head&gt;...&lt;/head&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">METADATA</span>
+                    </div>
+                    <h3>Page title</h3>
+                    <p>Sets the title shown in the browser tab.</p>
+                    <pre><code>&lt;title&gt;My Website&lt;/title&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">CONTENT</span>
+                    </div>
+                    <h3>Headings</h3>
+                    <p>Create a heading hierarchy from most to least important.</p>
+                    <pre><code>&lt;h1&gt;Main heading&lt;/h1&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">CONTENT</span>
+                    </div>
+                    <h3>Paragraph</h3>
+                    <p>Groups a paragraph of text.</p>
+                    <pre><code>&lt;p&gt;A short paragraph.&lt;/p&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LINK</span>
+                    </div>
+                    <h3>Anchor link</h3>
+                    <p>Links to another page or a location on the page.</p>
+                    <pre><code>&lt;a href="about.html"&gt;About&lt;/a&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">MEDIA</span>
+                    </div>
+                    <h3>Image</h3>
+                    <p>Displays an image. Always provide useful alt text.</p>
+                    <pre><code>&lt;img src="photo.jpg" alt="Description"&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LIST</span>
+                    </div>
+                    <h3>Lists</h3>
+                    <p>Create unordered or numbered lists with list items.</p>
+                    <pre><code>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">SEMANTIC</span>
+                    </div>
+                    <h3>Header</h3>
+                    <p>Represents introductory content for a page or section.</p>
+                    <pre><code>&lt;header&gt;Site name&lt;/header&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">SEMANTIC</span>
+                    </div>
+                    <h3>Navigation</h3>
+                    <p>Holds important navigation links.</p>
+                    <pre><code>&lt;nav&gt;&lt;a href="/"&gt;Home&lt;/a&gt;&lt;/nav&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">SEMANTIC</span>
+                    </div>
+                    <h3>Main content</h3>
+                    <p>Identifies the main content of the document.</p>
+                    <pre><code>&lt;main&gt;Page content&lt;/main&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">SEMANTIC</span>
+                    </div>
+                    <h3>Section</h3>
+                    <p>Groups related content under a theme or heading.</p>
+                    <pre><code>&lt;section&gt;&lt;h2&gt;About&lt;/h2&gt;&lt;/section&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">FORM</span>
+                    </div>
+                    <h3>Form</h3>
+                    <p>Groups controls used to collect user information.</p>
+                    <pre><code>&lt;form action="/send" method="post"&gt;...&lt;/form&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">FORM</span>
+                    </div>
+                    <h3>Input</h3>
+                    <p>Creates an interactive field for user input.</p>
+                    <pre><code>&lt;input type="email" required&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">INTERACTION</span>
+                    </div>
+                    <h3>Button</h3>
+                    <p>Creates a clickable button for an action.</p>
+                    <pre><code>&lt;button type="button"&gt;Click me&lt;/button&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">CONTENT</span>
+                    </div>
+                    <h3>Important text</h3>
+                    <p>Marks text as strongly important.</p>
+                    <pre><code>&lt;strong&gt;Important&lt;/strong&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">SEMANTIC</span>
+                    </div>
+                    <h3>Footer</h3>
+                    <p>Represents footer information for a page or section.</p>
+                    <pre><code>&lt;footer&gt;Copyright 2026&lt;/footer&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">GLOBAL</span>
+                    </div>
+                    <h3>Unique ID</h3>
+                    <p>Gives an element a unique identifier.</p>
+                    <pre><code>&lt;h1 id="main-title"&gt;Welcome&lt;/h1&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">GLOBAL</span>
+                    </div>
+                    <h3>Class attribute</h3>
+                    <p>Assigns a class name for CSS styling or JavaScript.</p>
+                    <pre><code>&lt;p class="highlight"&gt;Hello world&lt;/p&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">GLOBAL</span>
+                    </div>
+                    <h3>Inline style</h3>
+                    <p>Adds CSS directly to an HTML element.</p>
+                    <pre><code>&lt;p style="color: blue;"&gt;Blue text&lt;/p&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">GLOBAL</span>
+                    </div>
+                    <h3>Title attribute</h3>
+                    <p>Provides extra information, often shown as a tooltip.</p>
+                    <pre><code>&lt;button title="Save your work"&gt;Save&lt;/button&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LINK</span>
+                    </div>
+                    <h3>Link destination</h3>
+                    <p>Specifies the URL of a link.</p>
+                    <pre><code>&lt;a href="https://example.com"&gt;Visit site&lt;/a&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">LINK</span>
+                    </div>
+                    <h3>Link target</h3>
+                    <p>Specifies where to open the linked page.</p>
+                    <pre><code>&lt;a href="about.html" target="_blank" rel="noopener"&gt;About&lt;/a&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+                    <div class="card-top">
+                        <span class="item-type">MEDIA</span>
+                    </div>
+                    <h3>Source attribute</h3>
+                    <p>Specifies the location of an image or media file.</p>
+                    <pre><code>&lt;img src="photo.jpg" alt="A photo"&gt;</code></pre>
+                </article>
+
+                <article class="cheat-card">
+    <div class="card-top">
+        <span class="item-type">MEDIA</span>
+    </div>
+    <h3>Alternative text</h3>
+    <p>Describes an image.</p>
+    <pre><code>&lt;img src="photo.jpg" alt="A photo"&gt;</code></pre>
+</article>
+            </div>
+        </section>
+    </main>
+ <footer class="site-footer">
+
+        <a class="brand" href="index.html">
+            <span>Harsh.dev</span>
+        </a>
+
+         <p>Harsh Development Project 2026</p>
+    </footer>
+</body>
+</html>
